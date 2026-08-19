@@ -1,0 +1,11 @@
+{
+  "name": "outboxlabs_assignment",
+  "version": "1.0.0",
+  "description": "A full-stack email scheduling system with BullMQ queuing, Redis rate limiting, PostgreSQL persistence, Google OAuth, and an Ethereal Email preview transport.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
